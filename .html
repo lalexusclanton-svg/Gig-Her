@@ -1,0 +1,152 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cape Town – Creative Business</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #6f7f99;
+      --cream: #f6f4ef;
+      --soft-gray: #e3e7e6;
+      --dark: #2b2b2b;
+      --accent: #d39a73;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--cream);
+      color: var(--dark);
+    }
+
+    /* Top Utility Bar */
+    .top-bar {
+      background: #dfe7e6;
+      font-size: 12px;
+      padding: 10px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Navigation */
+    header {
+      background: var(--cream);
+      border-bottom: 1px solid var(--soft-gray);
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 24px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav ul {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--dark);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      letter-spacing: 3px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--blue);
+      padding: 80px 40px;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-text small {
+      font-style: italic;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    .hero-text h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 72px;
+      line-height: 1;
+      margin: 20px 0;
+      color: white;
+    }
+
+    .hero-text p {
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      color: #f0f0f0;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .hero-image img {
+      width: 100%;
+      border-radius: 4px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-text h1 {
+        font-size: 52px;
+      }
+
+      .nav ul {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <span>the free guide · add your creative lead magne
